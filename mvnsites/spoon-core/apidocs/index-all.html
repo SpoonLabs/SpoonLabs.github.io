@@ -1544,7 +1544,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="spoon/reflect/declaration/CtElement.html#asIterable()" class="member-name-link">asIterable()</a> - Method in interface spoon.reflect.declaration.<a href="spoon/reflect/declaration/CtElement.html" title="interface in spoon.reflect.declaration">CtElement</a></dt>
 <dd>
-<div class="block">Returns an Iterable instance of this CtElement, allowing for dfs traversal of its descendants.</div>
+<div class="block">Returns an Iterable instance that allows depth-first traversal of this CtElement
+ and all its descendants.</div>
 </dd>
 <dt><a href="spoon/support/reflect/declaration/CtElementImpl.html#asIterable()" class="member-name-link">asIterable()</a> - Method in class spoon.support.reflect.declaration.<a href="spoon/support/reflect/declaration/CtElementImpl.html" title="class in spoon.support.reflect.declaration">CtElementImpl</a></dt>
 <dd>&nbsp;</dd>
@@ -5675,7 +5676,7 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="spoon/reflect/visitor/CtIterator.html" class="type-name-link" title="class in spoon.reflect.visitor">CtIterator</a> - Class in <a href="spoon/reflect/visitor/package-summary.html">spoon.reflect.visitor</a></dt>
 <dd>
-<div class="block">A class to be able to iterate over the children elements in the tree of a given node, in depth-first order.</div>
+<div class="block">An iterator over a given node and all its descendants in depth-first order.</div>
 </dd>
 <dt><a href="spoon/reflect/visitor/CtIterator.html#%3Cinit%3E(spoon.reflect.declaration.CtElement)" class="member-name-link">CtIterator(CtElement)</a> - Constructor for class spoon.reflect.visitor.<a href="spoon/reflect/visitor/CtIterator.html" title="class in spoon.reflect.visitor">CtIterator</a></dt>
 <dd>
@@ -6601,7 +6602,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="spoon/reflect/declaration/CtElement.html#descendantIterator()" class="member-name-link">descendantIterator()</a> - Method in interface spoon.reflect.declaration.<a href="spoon/reflect/declaration/CtElement.html" title="interface in spoon.reflect.declaration">CtElement</a></dt>
 <dd>
-<div class="block">Returns an iterator over this CtElement's descendants.</div>
+<div class="block">Returns an iterator over this CtElement and all its descendants in depth-first order.</div>
 </dd>
 <dt><a href="spoon/support/reflect/declaration/CtElementImpl.html#descendantIterator()" class="member-name-link">descendantIterator()</a> - Method in class spoon.support.reflect.declaration.<a href="spoon/support/reflect/declaration/CtElementImpl.html" title="class in spoon.support.reflect.declaration">CtElementImpl</a></dt>
 <dd>&nbsp;</dd>
@@ -14212,7 +14213,7 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Matches all matchers of this <a href="spoon/pattern/internal/matcher/Matchers.html" title="interface in spoon.pattern.internal.matcher"><code>Matchers</code></a> instance with `targets`</div>
 </dd>
-<dt><a href="spoon/pattern/internal/node/ConstantNode.html#matchAllWith(spoon.pattern.internal.matcher.TobeMatched)" class="member-name-link">matchAllWith(TobeMatched)</a> - Method in class spoon.pattern.internal.node.<a href="spoon/pattern/internal/node/ConstantNode.html" title="class in spoon.pattern.internal.node">ConstantNode</a></dt>
+<dt><a href="spoon/pattern/internal/node/ElementNode.html#matchAllWith(spoon.pattern.internal.matcher.TobeMatched)" class="member-name-link">matchAllWith(TobeMatched)</a> - Method in class spoon.pattern.internal.node.<a href="spoon/pattern/internal/node/ElementNode.html" title="class in spoon.pattern.internal.node">ElementNode</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="spoon/pattern/internal/node/ForEachNode.html#matchAllWith(spoon.pattern.internal.matcher.TobeMatched)" class="member-name-link">matchAllWith(TobeMatched)</a> - Method in class spoon.pattern.internal.node.<a href="spoon/pattern/internal/node/ForEachNode.html" title="class in spoon.pattern.internal.node">ForEachNode</a></dt>
 <dd>&nbsp;</dd>
@@ -14297,7 +14298,7 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="spoon/pattern/internal/node/StringNode.html#matchTarget(java.lang.Object,spoon.support.util.ImmutableMap)" class="member-name-link">matchTarget(Object, ImmutableMap)</a> - Method in class spoon.pattern.internal.node.<a href="spoon/pattern/internal/node/StringNode.html" title="class in spoon.pattern.internal.node">StringNode</a></dt>
 <dd>&nbsp;</dd>
-<dt><a href="spoon/pattern/internal/node/ForEachNode.html#matchTargets(spoon.pattern.internal.matcher.TobeMatched,spoon.pattern.internal.matcher.Matchers)" class="member-name-link">matchTargets(TobeMatched, Matchers)</a> - Method in class spoon.pattern.internal.node.<a href="spoon/pattern/internal/node/ForEachNode.html" title="class in spoon.pattern.internal.node">ForEachNode</a></dt>
+<dt><a href="spoon/pattern/internal/node/ElementNode.html#matchTargets(spoon.pattern.internal.matcher.TobeMatched,spoon.pattern.internal.matcher.Matchers)" class="member-name-link">matchTargets(TobeMatched, Matchers)</a> - Method in class spoon.pattern.internal.node.<a href="spoon/pattern/internal/node/ElementNode.html" title="class in spoon.pattern.internal.node">ElementNode</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="spoon/pattern/internal/node/ListOfNodes.html#matchTargets(spoon.pattern.internal.matcher.TobeMatched,spoon.pattern.internal.matcher.Matchers)" class="member-name-link">matchTargets(TobeMatched, Matchers)</a> - Method in class spoon.pattern.internal.node.<a href="spoon/pattern/internal/node/ListOfNodes.html" title="class in spoon.pattern.internal.node">ListOfNodes</a></dt>
 <dd>&nbsp;</dd>
